@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -592, y: -174}
+  m_AnchoredPosition: {x: -350, y: -416}
   m_SizeDelta: {x: 348.816, y: 1211.1399}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5194522
@@ -744,7 +744,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -837.3, y: -419}
+  m_AnchoredPosition: {x: -837.3, y: -172}
   m_SizeDelta: {x: 348.816, y: 1211.1399}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &447272597
@@ -1793,7 +1793,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -345.2, y: -419}
+  m_AnchoredPosition: {x: -593, y: -417}
   m_SizeDelta: {x: 348.816, y: 1211.1399}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &838725206
@@ -2554,9 +2554,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Wood : 0
-
-'
+  m_text: "\uBAA9\uC7AC : 0"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0d3d7b2d1c4601f4e9bd471d06017338, type: 2}
   m_sharedMaterial: {fileID: 2989127111070925817, guid: 0d3d7b2d1c4601f4e9bd471d06017338, type: 2}
@@ -3091,7 +3089,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -592, y: -419}
+  m_AnchoredPosition: {x: -837, y: -419}
   m_SizeDelta: {x: 348.816, y: 1211.1399}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1821876490
@@ -3167,7 +3165,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -837, y: -173}
+  m_AnchoredPosition: {x: -592, y: -173}
   m_SizeDelta: {x: 348.816, y: 1211.1399}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1830145130
